@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat • mariomoura2agente03</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="chat-shell">
+    <!-- Cabeçalho fixo com o nome do agente, status e botão Nova conversa -->
+    <header class="chat-header">
+      <div class="agent-identity">
+        <div class="agent-avatar" aria-hidden="true">AI</div>
+        <div class="agent-meta">
+          <h1 id="agent-name" class="agent-name">mariomoura2agente03</h1>
+          <p id="agent-subtitle" class="agent-subtitle">
+            Assistente conectado ao Microsoft Foundry
+          </p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <span id="connection-status" class="status-badge status-connecting" role="status">
+          Conectando...
+        </span>
+        <button
+          id="new-chat-btn"
+          type="button"
+          class="btn-secondary"
+          title="Limpar o histórico atual e iniciar uma nova conversa"
+        >
+          Nova conversa
+        </button>
+      </div>
+    </header>
+
+    <!-- Banner de erro amigável (exibido apenas quando ocorrer alguma falha) -->
+    <div id="error-banner" class="error-banner hidden" role="alert">
+      <span id="error-message"></span>
+      <button id="retry-btn" type="button" class="btn-link">Tentar novamente</button>
+    </div>
+
+    <!-- Lista rolável de mensagens -->
+    <main id="messages-container" class="messages-container" aria-live="polite">
+      <!-- As mensagens são inseridas dinamicamente pelo app.js -->
+    </main>
+
+    <!-- Área de digitação e envio -->
+    <footer class="chat-footer">
+      <form id="chat-form" class="chat-form" novalidate>
+        <label for="message-input" class="sr-only">Digite sua mensagem</label>
+        <textarea
+          id="message-input"
+          class="message-input"
+          rows="1"
+          placeholder="Digite sua mensagem... (Enter para enviar, Shift+Enter para quebrar linha)"
+          autocomplete="off"
+          disabled
+        ></textarea>
+        <button id="send-btn" type="submit" class="btn-primary" disabled>
+          Enviar
+        </button>
+      </form>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

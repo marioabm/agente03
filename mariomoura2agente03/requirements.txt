@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+python-dotenv
+azure-identity
+azure-ai-projects>=2.1.0

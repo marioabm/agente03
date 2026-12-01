@@ -1,0 +1,20 @@
+# Variáveis de ambiente com dados do projeto
+.env
+
+# Ambientes virtuais Python
+.venv/
+venv/
+
+# Dependências JavaScript (caso venha a usar no futuro)
+node_modules/
+
+# Cache e arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Arquivos de sistema operacional e editor
+.DS_Store
+Thumbs.db
+.vscode/
